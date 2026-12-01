@@ -118,8 +118,6 @@ a { color: inherit; text-decoration: none; }
 .btn:hover, .btn:focus-visible { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .btn--ghost { background: transparent; color: var(--ink); }
 .btn--ghost:hover, .btn--ghost:focus-visible { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.btn .arrow { transition: transform .2s ease; }
-.btn:hover .arrow { transform: translateX(3px); }
 
 /* ---------- nav ---------- */
 .nav {
@@ -231,7 +229,7 @@ a.row:hover .row__go, a.row:focus-visible .row__go { color: var(--accent-text); 
 .case__body p.muted { color: var(--ink-60); }
 .case__body ul { list-style: none; margin: 10px 0 4px; padding: 0; max-width: 68ch; }
 .case__body li { padding-left: 22px; position: relative; margin-bottom: 8px; color: var(--ink); }
-.case__body li::before { content: "→"; position: absolute; left: 0; color: var(--accent); font-family: var(--mono); }
+.case__body li::before { content: "–"; position: absolute; left: 0; color: var(--ink-60); }
 .stat-strip { display: flex; flex-wrap: wrap; gap: clamp(20px, 4vw, 48px); margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--ink-20); }
 .stat .n { font-weight: 700; font-size: clamp(1.6rem, 3.5vw, 2.4rem); letter-spacing: -0.03em; display: block; white-space: nowrap; }
 .stat .l { font-family: var(--mono); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-60); }
