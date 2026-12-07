@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niklaas Dumroese — Consulting CV</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  @page {
+    size: A4;
+    margin: 11mm 14mm 11mm 14mm;
+  }
+
+  body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 8.2pt;
+    line-height: 1.36;
+    color: #1a1a1a;
+    background: #fff;
+  }
+
+  /* ── Header ── */
+  .header {
+    margin-bottom: 6px;
+  }
+
+  .header h1 {
+    font-size: 20pt;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    line-height: 1.1;
+    color: #0d0d0d;
+  }
+
+  .header .subtitle {
+    font-size: 7.7pt;
+    font-weight: 600;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: #444;
+    margin-top: 3px;
+    margin-bottom: 6px;
+  }
+
+  .header .summary {
+    font-size: 8.1pt;
+    line-height: 1.4;
+    color: #2a2a2a;
+    max-width: 100%;
+  }
+
+  hr.rule {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 6px 0 6px;
+  }
+
+  /* ── Two-column body ── */
+  .body {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .main {
+    flex: 1 1 64%;
+  }
+
+  .sidebar {
+    flex: 0 0 30%;
+    width: 30%;
+  }
+
+  /* ── Section headings ── */
+  .section-heading {
+    font-size: 7pt;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #444;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 2px;
+    margin-bottom: 5px;
+  }
+
+  /* ── Engagement case blocks ── */
+  .case {
+    margin-bottom: 6px;
+  }
+
+  .case-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 6px;
+  }
+
+  .case-title {
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #0d0d0d;
+    flex: 1;
+  }
+
+  .case-meta {
+    font-size: 7.3pt;
+    color: #555;
+    white-space: nowrap;
+  }
+
+  .case-sub {
+    font-size: 7.3pt;
+    color: #666;
+    font-style: italic;
+    margin-top: 1px;
+    margin-bottom: 3px;
+  }
+
+  .case ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2px;
+  }
+
+  .case ul li {
+    padding-left: 10px;
+    text-indent: -10px;
+    margin-bottom: 2px;
+    font-size: 7.7pt;
+    line-height: 1.34;
+    color: #1a1a1a;
+  }
+
+  .case ul li::before {
+    content: "– ";
+    color: #888;
+  }
+
+  .case-tags {
+    font-size: 7.1pt;
+    color: #666;
+  }
+
+  .case-tags span {
+    font-weight: 700;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 6.6pt;
+    margin-right: 4px;
+  }
+
+  .case-brief {
+    font-size: 7.7pt;
+    line-height: 1.4;
+    color: #1a1a1a;
+    margin-bottom: 3px;
+  }
+
+  /* ── Sidebar ── */
+  .sidebar-section {
+    margin-bottom: 8px;
+  }
+
+  .sidebar-section p,
+  .sidebar-section a {
+    font-size: 7.5pt;
+    line-height: 1.4;
+    color: #1a1a1a;
+    display: block;
+    text-decoration: none;
+  }
+
+  .skill-group {
+    margin-bottom: 4px;
+  }
+
+  .skill-label {
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #1a1a1a;
+    display: block;
+    margin-bottom: 1px;
+  }
+
+  .skill-list {
+    font-size: 7.4pt;
+    color: #333;
+    line-height: 1.38;
+  }
+
+  .cert-item {
+    font-size: 7.5pt;
+    color: #1a1a1a;
+    line-height: 1.42;
+  }
+
+  .project-item {
+    margin-bottom: 4px;
+  }
+
+  .project-name {
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #1a1a1a;
+    display: block;
+  }
+
+  .project-desc {
+    font-size: 7.4pt;
+    color: #333;
+    line-height: 1.38;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Niklaas Dumroese</h1>
+  <div class="subtitle">AI &amp; Agentic Systems Consultant — GTM &amp; Marketing Operations</div>
+  <p class="summary">I design and build production agentic systems for revenue and marketing organisations — multi-agent orchestration, RAG memory architectures, and evaluation frameworks that hold up under real operational load. I pair that with the operational discipline to make AI adoption durable: governance, data quality, and change management that gets a team from working prototype to daily-use tool.</p>
+</div>
+
+<hr class="rule">
+
+<div class="body">
+
+  <!-- Main: Engagements -->
+  <div class="main">
+    <div class="section-heading">Selected Engagements</div>
+
+    <div class="case">
+      <div class="case-header">
+        <span class="case-title">Production Multi-Agent System for a 30-Person Marketing Org</span>
+        <span class="case-meta">Pleo · Feb–Jun 2026</span>
+      </div>
+      <div class="case-sub">Marketing team needed to scale content, reporting, and knowledge-maintenance output without adding headcount — starting from zero AI infrastructure.</div>
+      <ul>
+        <li>Designed and built a multi-agent orchestration system: specialised skill agents, tool-use patterns, MCP integrations (Canva, Linear, Miro), orchestrator agents coordinating subagents in parallel for autonomous 24/7 operation.</li>
+        <li>Built self-improving feedback loops — weekly reflection agents proposing rule changes, monthly evolution cycles auto-approving improvements against benchmark scores, decay-weighted memory scoring.</li>
+        <li>Built the retrieval substrate: a ~1,000-document vector-indexed wiki with semantic search, context-budget management, and automated pruning.</li>
+        <li>Designed the evaluation layer: skill-trigger accuracy benchmarks, output-quality scoring, retrieval-precision metrics, regression tracking.</li>
+        <li>Result: adoption went from zero to 74% daily AI tool usage (n=23, Mar 2026); 3 workflows shipped to production; enablement workshop and onboarding guides delivered across 6 functions.</li>
+      </ul>
+      <div class="case-tags"><span>Stack</span>Multi-agent orchestration · MCP · RAG / vector search · eval design · Claude &amp; Claude Code</div>
+    </div>
+
+    <div class="case">
+      <div class="case-header">
+        <span class="case-title">AI Adoption &amp; Marketing Ops Governance at Scale</span>
+        <span class="case-meta">Pleo · Jul 2026–present</span>
+      </div>
+      <div class="case-sub">Following the system build above, adoption needed governance rigorous enough to scale beyond a single champion's involvement.</div>
+      <ul>
+        <li>Own Marketing Ops process governance end-to-end — campaign workflow intake, approvals, HubSpot workflow health — with auditable documentation removing tribal-knowledge dependency.</li>
+        <li>Run the MBR/QBR reporting cadence and cross-stack data governance (attribution, lifecycle alignment), partnering with Data and BAT teams to fix issues upstream.</li>
+        <li>Lead translation of AI capability into durable operational process — the governance and enablement layer that makes tools stick past the pilot.</li>
+      </ul>
+      <div class="case-tags"><span>Stack</span>Governance design · HubSpot · data-quality programmes · change management</div>
+    </div>
+
+    <div class="case">
+      <div class="case-header">
+        <span class="case-title">Internal Context Management App (Web + MCP)</span>
+        <span class="case-meta">Pleo · Jul 2026–present</span>
+      </div>
+      <div class="case-sub">Marketing knowledge and decision context were scattered and unauditable, with no structured way to surface performance signal already sitting in Notion.</div>
+      <ul>
+        <li>Built a web app and MCP server exposing an internal context-management layer for the marketing org.</li>
+        <li>Connected it to GitHub for a full audit trail of context and knowledge changes.</li>
+        <li>Connected it to Notion to surface promotion-candidate proposals from logged work.</li>
+      </ul>
+      <div class="case-tags"><span>Stack</span>MCP · web app · GitHub · Notion API</div>
+    </div>
+
+    <div class="case">
+      <div class="case-header">
+        <span class="case-title">HubSpot Data Quality Audit &amp; Remediation Plan</span>
+        <span class="case-meta">Pleo · Jul 2026–present</span>
+      </div>
+      <div class="case-sub">Duplicate contacts and deals were piling up in HubSpot with no clear root cause, undermining trust in CRM data.</div>
+      <ul>
+        <li>Audited ingest paths across the Pleo codebase to trace the source of the duplication.</li>
+        <li>Found two concurrent, uncoordinated ingest paths — Kafka producers and a reverse-ETL flow — writing to HubSpot with no pre-ingest dedup step; whichever path fired first determined which system's record became the duplicate.</li>
+        <li>Delivered a remediation plan identifying the root cause and the fix required to close the gap.</li>
+      </ul>
+      <div class="case-tags"><span>Stack</span>HubSpot · Kafka · reverse ETL · data audit</div>
+    </div>
+
+    <div class="case">
+      <div class="case-header">
+        <span class="case-title">Data Foundation &amp; Incrementality Measurement</span>
+        <span class="case-meta">Pleo · Oct 2021–Feb 2026</span>
+      </div>
+      <div class="case-sub">Needed a clean, GDPR-compliant data foundation and rigorous impact measurement — the substrate the current agentic layer runs on.</div>
+      <ul>
+        <li>Owned the Segment CDP end-to-end; implemented CAPI events with high-quality matching parameters; kept pipelines clean and compliant across marketing, product, data, and legal.</li>
+        <li>Built an incrementality testing framework from scratch (Python + ads-platform APIs), establishing the experimentation culture that now underpins agent-driven creative testing.</li>
+        <li>Result: CAC improved ~15%, CVR improved ~7%, contributed to 2M€+ ARR uplift, open pipeline generation up ~10%.</li>
+      </ul>
+      <div class="case-tags"><span>Stack</span>Segment CDP · CAPI · Google Tag Manager · Python · experimentation design</div>
+    </div>
+
+  </div>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <div class="sidebar-section">
+      <div class="section-heading">Contact</div>
+      <a href="tel:+4917657914986">+49 176 57914986</a>
+      <a href="mailto:hello@nikdumroese.com">hello@nikdumroese.com</a>
+      <a href="https://linkedin.com/in/nikdumroese">linkedin.com/in/nikdumroese</a>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="section-heading">Independent Projects</div>
+      <div class="project-item">
+        <span class="project-name">audit-swarm</span>
+        <span class="project-desc">Harness-agnostic multi-agent swarm that runs parallel agents against the same claims/plan and combines verdicts mechanically — for code audits, research verification, plan stress-testing.</span>
+      </div>
+      <div class="project-item">
+        <span class="project-name">knowledge-base-ops</span>
+        <span class="project-desc">Token-efficient persistent knowledge base for LLM teams; compresses content into typed summaries at write time, progressively loads only what's relevant at query time.</span>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="section-heading">Skills</div>
+
+      <div class="skill-group">
+        <span class="skill-label">Agentic Systems</span>
+        <span class="skill-list">Multi-agent orchestration, skill/tool/memory/eval decomposition, self-improving feedback loops, MCP, RAG architecture, vector search, context management, Claude / Claude Code</span>
+      </div>
+
+      <div class="skill-group">
+        <span class="skill-label">Evals &amp; Observability</span>
+        <span class="skill-list">Benchmark design, regression tracking, output quality scoring, retrieval precision metrics, structured logging</span>
+      </div>
+
+      <div class="skill-group">
+        <span class="skill-label">Data &amp; Analytics</span>
+        <span class="skill-list">Python, SQL, BigQuery, ARIMAX / marketing mix modelling, Amplitude, Looker Studio, Fivetran, Streamlit</span>
+      </div>
+
+      <div class="skill-group">
+        <span class="skill-label">Marketing Infrastructure</span>
+        <span class="skill-list">Segment (CDP), CAPI, Google Tag Manager, HubSpot, incrementality testing, Google Ads, Meta Ads, Search Ads 360</span>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="section-heading">Education</div>
+      <p style="font-weight:600;">BA Political Science</p>
+      <p>The University of Montana, USA</p>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="section-heading">Certifications</div>
+      <p class="cert-item">Google Tag Manager</p>
+      <p class="cert-item">Google Ads — Search &amp; Display</p>
+      <p class="cert-item">Google Analytics</p>
+      <p class="cert-item">Search Ads 360</p>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
