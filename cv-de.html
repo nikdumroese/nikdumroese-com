@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niklaas Dumroese — Lebenslauf</title>
+<meta name="robots" content="noindex" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  @page {
+    size: A4;
+    margin: 11mm 14mm 11mm 14mm;
+  }
+
+  body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 8pt;
+    line-height: 1.4;
+    color: #1a1a1a;
+    background: #fff;
+  }
+
+  /* ── Header ── */
+  .header {
+    margin-bottom: 8px;
+  }
+
+  .header h1 {
+    font-size: 22pt;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    line-height: 1.1;
+    color: #0d0d0d;
+  }
+
+  .header .subtitle {
+    font-size: 7.8pt;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #444;
+    margin-top: 3px;
+    margin-bottom: 9px;
+  }
+
+  .header .summary {
+    font-size: 8pt;
+    line-height: 1.45;
+    color: #2a2a2a;
+    max-width: 100%;
+  }
+
+  /* ── Two-column body ── */
+  .body {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+  }
+
+  .main {
+    flex: 1 1 62%;
+  }
+
+  .sidebar {
+    flex: 0 0 30%;
+    width: 30%;
+  }
+
+  /* ── Section headings ── */
+  .section-heading {
+    font-size: 7pt;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: #444;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 2px;
+    margin-bottom: 5px;
+  }
+
+  /* ── Experience ── */
+  .job {
+    margin-bottom: 8px;
+  }
+
+  .job + .job {
+    margin-top: 26px;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .job-title {
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #0d0d0d;
+    flex: 1;
+  }
+
+  .job-date {
+    font-size: 7.6pt;
+    color: #555;
+    white-space: nowrap;
+  }
+
+  .job-sub {
+    font-size: 7.4pt;
+    color: #666;
+    font-style: italic;
+    margin-top: 1px;
+    margin-bottom: 5px;
+  }
+
+  .job ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .job ul li {
+    padding-left: 10px;
+    text-indent: -10px;
+    margin-bottom: 3px;
+    font-size: 7.9pt;
+    line-height: 1.4;
+    color: #1a1a1a;
+  }
+
+  .job ul li::before {
+    content: "– ";
+    color: #888;
+  }
+
+  /* ── Sidebar ── */
+  .sidebar-section {
+    margin-bottom: 9px;
+  }
+
+  .sidebar-section + .sidebar-section {
+    margin-top: 22px;
+  }
+
+  .sidebar-section p,
+  .sidebar-section a {
+    font-size: 7.8pt;
+    line-height: 1.5;
+    color: #1a1a1a;
+    display: block;
+    text-decoration: none;
+  }
+
+  .degree {
+    font-weight: 600;
+  }
+
+  .skill-group {
+    margin-bottom: 5px;
+  }
+
+  .skill-label {
+    font-size: 7.8pt;
+    font-weight: 700;
+    color: #1a1a1a;
+    display: block;
+    margin-bottom: 1px;
+  }
+
+  .skill-list {
+    font-size: 7.8pt;
+    color: #333;
+    line-height: 1.45;
+  }
+
+  .cert-item {
+    font-size: 7.8pt;
+    color: #1a1a1a;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <h1>Niklaas Dumroese</h1>
+  <div class="subtitle">AI GTM Operations</div>
+  <p class="summary">Ich verantworte GTM-Operations und KI-Enablement für Marketingteams. Bei Pleo gehören dazu Marketing-Ops-Governance, HubSpot, der MBR/QBR-Reporting-Rhythmus und Datenqualität sowie ein produktives Agentensystem, das Content, Reporting und Wissenspflege für ein Marketingteam mit über 30 Personen übernimmt.</p>
+</div>
+
+<!-- Body -->
+<div class="body">
+
+  <!-- Main: Experience -->
+  <div class="main">
+    <div class="section-heading">Berufserfahrung</div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">AI &amp; GTM Operations Enablement Manager | Pleo</span>
+        <span class="job-date">Juli 2026 &ndash; heute</span>
+      </div>
+      <div class="job-sub">Revenue Operations</div>
+      <ul>
+        <li>Verantwortlich für die Prozess-Governance im Marketing Ops: Kampagnen-Intake, Freigabe-Workflows und HubSpot-Workflows, so dokumentiert, dass der Prozess nicht mehr vom Wissen Einzelner abhängt.</li>
+        <li>HubSpot-Datenqualität über die gesamte Pleo-Codebasis auditiert: doppelte Kontakte und Deals auf zwei parallele Ingest-Pfade (Kafka-Producer und einen Reverse-ETL-Flow) ohne vorgeschaltete Deduplizierung zurückgeführt und den Maßnahmenplan geliefert.</li>
+        <li>Interne Context-Management-App (Web-App und MCP-Server) für die Marketingorganisation gebaut, mit GitHub als Audit-Trail für jede Änderung und einer Notion-Anbindung, die Promotion-Kandidaten vorschlägt.</li>
+        <li>Führung des Marketing-Reportings (MBR/QBR) und der Data Governance, darunter konsistente Attribution und abgestimmte Lifecycle-Stages, gemeinsam mit den Data- und BAT-Teams.</li>
+        <li>KI-Adoption in den MOps-Workflows vorangetrieben, inklusive Governance, QA-Checklisten und Onboarding-Material, damit Tools auch nach dem Pilot genutzt werden.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Marketing Enablement &amp; Efficacy Lead | Pleo</span>
+        <span class="job-date">Feb. 2026 &ndash; Juni 2026</span>
+      </div>
+      <ul>
+        <li>Produktives Agentensystem für ein Marketingteam mit über 30 Personen konzipiert und gebaut: Multi-Agent-Orchestrierung mit spezialisierten Skills, Tool-Use, MCP-Integrationen (Canva, Linear, Miro) und autonomem 24/7-Betrieb, bei dem Orchestrator-Agents spezialisierte Subagents parallel koordinieren. Content-Erstellung, Datenaktualisierung, Reporting und Wissenspflege laufen ohne manuelle Auslöser.</li>
+        <li>Selbstverbessernde Feedback-Schleifen ergänzt: Wöchentliche Reflexions-Agents schlagen Regeländerungen vor, monatliche Evolutionszyklen übernehmen eine Änderung nur, wenn die Benchmark-Scores steigen, und ein zeitgewichtetes Memory-Scoring priorisiert wertvolles Wissen.</li>
+        <li>Evaluations-Frameworks für Agentenqualität entwickelt: Benchmarks für Skill-Trigger-Genauigkeit, Output-Qualitäts-Evals und Retrieval-Precision-Metriken mit Regressions-Tracking in einer strukturierten Benchmark-Schicht.</li>
+        <li>Memory und Retrieval für die Agents eingerichtet: vektorindiziertes Wiki mit ca. 1.000 Dokumenten, semantische Suche, Context-Budget-Management und automatisiertes Pruning, damit die Agents innerhalb der Token-Grenzen arbeiten und relevanten Kontext über Sessions hinweg behalten.</li>
+        <li>Ohne bestehende KI-Infrastruktur gestartet und 74&nbsp;% tägliche KI-Tool-Nutzung im Team erreicht (Umfrage, n=23, März 2026); 3 Workflows in den produktiven Einsatz gebracht; KI-Enablement-Workshop geleitet und rollenspezifische Onboarding-Guides für 6 Marketingfunktionen geschrieben.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Performance Marketing Specialist → Senior | Pleo</span>
+        <span class="job-date">Okt. 2021 &ndash; Feb. 2026</span>
+      </div>
+      <ul>
+        <li>Segment (CDP) end-to-end verantwortet, CAPI-Events mit hochwertigen Matching-Parametern implementiert und mit Marketing, Produkt, Data und Legal für saubere, DSGVO-konforme Datenpipelines gesorgt. Auf diesem Fundament läuft heute die Agentenschicht.</li>
+        <li>Framework für Inkrementalitätstests in Python auf Basis der APIs der Werbeplattformen entwickelt und den CAC um ca. 15&nbsp;% verbessert; die agentengesteuerten Creative-Tests nutzen heute denselben Ansatz.</li>
+        <li>Conversion-Events auf Basis der Lifecycle-Stages und automatisiertes internes Reporting eingeführt, das Lücken zwischen Plattform- und Backend-Daten schließt: CVR um ca. 7&nbsp;% verbessert, Beitrag zu über 2&nbsp;Mio.&nbsp;€ zusätzlichem ARR und ca. 10&nbsp;% mehr offene Pipeline.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Paid User Acquisition Manager | Quandoo</span>
+        <span class="job-date">Juni 2019 &ndash; Sept. 2021</span>
+      </div>
+      <ul>
+        <li>Steuerung von Google-, Bing- und Meta-Kampagnen mit sechsstelligem Monatsbudget; automatisierte Kampagnenstrukturen über Search Ads 360 aufgebaut; A/B-Tests in SQL konzipiert und ausgewertet.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <div class="sidebar-section">
+      <div class="section-heading">Kontakt</div>
+      <a href="tel:+4917657914986">+49 176 57914986</a>
+      <a href="mailto:hello@nikdumroese.com">hello@nikdumroese.com</a>
+      <a href="https://linkedin.com/in/nikdumroese">linkedin.com/in/nikdumroese</a>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="section-heading">Ausbildung</div>
+      <p class="degree">Bachelor of Arts: Politikwissenschaft</p>
+      <p>The University of Montana</p>
+      <p>Missoula, Montana, USA</p>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="section-heading">Kenntnisse</div>
+
+      <div class="skill-group">
+        <span class="skill-label">Agentische Systeme</span>
+        <span class="skill-list">Multi-Agent-Orchestrierung, Aufteilung in Skills/Tools/Memory/Evals, selbstverbessernde Feedback-Schleifen, MCP, RAG-Architektur, Vektorsuche, Context-Management, Claude / Claude Code</span>
+      </div>
+
+      <div class="skill-group">
+        <span class="skill-label">Evals &amp; Observability</span>
+        <span class="skill-list">Benchmark-Design, Regressions-Tracking, Bewertung der Output-Qualität, Retrieval-Precision-Metriken, strukturiertes Logging</span>
+      </div>
+
+      <div class="skill-group">
+        <span class="skill-label">Daten &amp; Analytics</span>
+        <span class="skill-list">Python, SQL, BigQuery, ARIMAX / Marketing-Mix-Modelling, Amplitude, Looker Studio, Fivetran, Streamlit</span>
+      </div>
+
+      <div class="skill-group">
+        <span class="skill-label">Marketing-Infrastruktur</span>
+        <span class="skill-list">Segment (CDP), CAPI, Google Tag Manager, HubSpot, Inkrementalitätstests, Google Ads, Meta Ads, Search Ads 360</span>
+      </div>
+
+      <div class="skill-group">
+        <span class="skill-label">Web</span>
+        <span class="skill-list">HTML, CSS, JavaScript</span>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="section-heading">Zertifizierungen</div>
+      <p class="cert-item">Google Tag Manager</p>
+      <p class="cert-item">Google Ads — Suche &amp; Display</p>
+      <p class="cert-item">Google Analytics</p>
+      <p class="cert-item">Search Ads 360</p>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
