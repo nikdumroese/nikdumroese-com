@@ -15,10 +15,19 @@
 
   body {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    font-size: 8pt;
+    font-size: 9pt;
     line-height: 1.4;
     color: #1a1a1a;
     background: #fff;
+  }
+
+  /* @page margins only apply in print; mirror them on screen */
+  @media screen {
+    body {
+      max-width: 210mm;
+      margin: 0 auto;
+      padding: 11mm 14mm;
+    }
   }
 
   /* ── Header ── */
@@ -35,17 +44,37 @@
   }
 
   .header .subtitle {
-    font-size: 7.8pt;
+    font-size: 8.5pt;
     font-weight: 600;
-    letter-spacing: 1.8px;
     text-transform: uppercase;
     color: #444;
     margin-top: 3px;
-    margin-bottom: 9px;
+    margin-bottom: 4px;
+  }
+
+  .header .contact {
+    font-size: 8.5pt;
+    color: #333;
+    margin-bottom: 8px;
+  }
+
+  .header .core {
+    font-size: 9pt;
+    color: #1a1a1a;
+    margin-top: 5px;
+  }
+
+  .header .core + .core {
+    margin-top: 1px;
+  }
+
+  .header .contact a {
+    color: #333;
+    text-decoration: none;
   }
 
   .header .summary {
-    font-size: 8pt;
+    font-size: 9pt;
     line-height: 1.45;
     color: #2a2a2a;
     max-width: 100%;
@@ -58,27 +87,11 @@
     margin: 8px 0;
   }
 
-  /* ── Two-column body ── */
-  .body {
-    display: flex;
-    gap: 18px;
-    align-items: flex-start;
-  }
-
-  .main {
-    flex: 1 1 62%;
-  }
-
-  .sidebar {
-    flex: 0 0 30%;
-    width: 30%;
-  }
-
   /* ── Section headings ── */
+  /* No letter-spacing: tracked caps extract as "E X P E R I E N C E" and ATS parsers miss the section */
   .section-heading {
-    font-size: 7pt;
+    font-size: 8.5pt;
     font-weight: 700;
-    letter-spacing: 1.6px;
     text-transform: uppercase;
     color: #444;
     border-bottom: 1px solid #ddd;
@@ -92,7 +105,18 @@
   }
 
   .job + .job {
-    margin-top: 40px;
+    margin-top: 10px;
+  }
+
+  .role {
+    margin-top: 6px;
+  }
+
+  .role-title {
+    font-size: 9.2pt;
+    font-weight: 600;
+    color: #0d0d0d;
+    flex: 1;
   }
 
   .job-header {
@@ -103,20 +127,20 @@
   }
 
   .job-title {
-    font-size: 8.5pt;
+    font-size: 10.5pt;
     font-weight: 700;
     color: #0d0d0d;
     flex: 1;
   }
 
   .job-date {
-    font-size: 7.6pt;
+    font-size: 8.5pt;
     color: #555;
     white-space: nowrap;
   }
 
   .job-sub {
-    font-size: 7.4pt;
+    font-size: 8.3pt;
     color: #666;
     font-style: italic;
     margin-top: 1px;
@@ -132,7 +156,7 @@
     padding-left: 10px;
     text-indent: -10px;
     margin-bottom: 3px;
-    font-size: 7.9pt;
+    font-size: 9pt;
     line-height: 1.4;
     color: #1a1a1a;
   }
@@ -142,18 +166,14 @@
     color: #888;
   }
 
-  /* ── Sidebar ── */
+  /* ── Lower sections ── */
   .sidebar-section {
-    margin-bottom: 9px;
-  }
-
-  .sidebar-section + .sidebar-section {
-    margin-top: 22px;
+    margin-top: 16px;
   }
 
   .sidebar-section p,
   .sidebar-section a {
-    font-size: 7.8pt;
+    font-size: 8.8pt;
     line-height: 1.5;
     color: #1a1a1a;
     display: block;
@@ -161,25 +181,24 @@
   }
 
   .skill-group {
-    margin-bottom: 5px;
+    margin-bottom: 3px;
   }
 
   .skill-label {
-    font-size: 7.8pt;
+    font-size: 8.8pt;
     font-weight: 700;
     color: #1a1a1a;
-    display: block;
-    margin-bottom: 1px;
+    margin-right: 4px;
   }
 
   .skill-list {
-    font-size: 7.8pt;
+    font-size: 8.8pt;
     color: #333;
     line-height: 1.45;
   }
 
   .cert-item {
-    font-size: 7.8pt;
+    font-size: 8.8pt;
     color: #1a1a1a;
     line-height: 1.6;
   }
@@ -190,123 +209,110 @@
 <!-- Header -->
 <div class="header">
   <h1>Niklaas Dumroese</h1>
-  <div class="subtitle">AI GTM Operations</div>
-  <p class="summary">I run GTM operations and AI enablement for marketing teams. At Pleo that covers marketing ops governance, HubSpot ownership, the MBR/QBR reporting cadence and data quality, alongside a production agent system that handles content, reporting and knowledge upkeep for a 30+ person marketing team.</p>
+  <div class="subtitle">AI Automation Lead</div>
+  <p class="contact">+49 176 57914986 &middot; <a href="mailto:hello@nikdumroese.com">hello@nikdumroese.com</a> &middot; <a href="https://linkedin.com/in/nikdumroese">linkedin.com/in/nikdumroese</a> &middot; <a href="https://github.com/nikdumroese">github.com/nikdumroese</a> &middot; <a href="https://nikdumroese.com">nikdumroese.com</a></p>
+  <p class="summary">I build and run AI systems for GTM teams. At Pleo I took a 30+ person marketing team from no AI infrastructure to a production agent system and 74% daily AI tool use, then moved to Revenue Operations, where we halved the Marketing Ops backlog.</p>
+  <p class="core"><strong>Core tools:</strong> Claude / Claude Code, MCP, RAG, agent evals, Python, SQL, BigQuery, HubSpot, Segment, Zapier</p>
+  <p class="core"><strong>Languages:</strong> English (native), German (B2)</p>
 </div>
-
-<hr style="display:none">
 
 <!-- Body -->
 <div class="body">
 
-  <!-- Main: Experience -->
   <div class="main">
     <div class="section-heading">Experience</div>
 
     <div class="job">
       <div class="job-header">
-        <span class="job-title">AI &amp; GTM Operations Enablement Manager | Pleo</span>
-        <span class="job-date">Jul 2026 &ndash; present</span>
+        <span class="job-title">Pleo</span>
+        <span class="job-date">Oct 2021 &ndash; present</span>
       </div>
-      <div class="job-sub">Revenue Operations</div>
+      <div class="job-sub">Spend management SaaS &middot; three roles in 5+ years</div>
+
+      <div class="role">
+      <div class="job-header">
+        <span class="role-title">AI Automation Lead, Marketing</span>
+        <span class="job-date">Feb 2026 &ndash; present</span>
+      </div>
+      <div class="job-sub">Marketing team, then Revenue Operations from Jul 2026</div>
       <ul>
-        <li>Own Marketing Ops process governance: campaign intake, approval workflows and HubSpot workflow health, documented so the process no longer depends on what individual people remember.</li>
-        <li>Audited HubSpot data quality across the Pleo codebase and traced duplicate contacts and deals to two concurrent ingest paths (Kafka producers and a reverse-ETL flow) with no dedup step before ingest; delivered the remediation plan.</li>
-        <li>Built an internal context-management app (web app and MCP server) for the marketing org, with GitHub as the audit trail for every change and a Notion connection that proposes promotion candidates.</li>
-        <li>Run the marketing reporting cadence (MBR/QBR) and data governance, including attribution consistency and lifecycle stage alignment, with the Data and BAT teams.</li>
-        <li>Lead AI adoption across MOps workflows, including the governance, QA checklists and onboarding material that keep tools in use after the pilot.</li>
+        <li>Reached 74% daily AI tool use across the team (n=23 survey, March 2026); shipped 3 workflows into production use; ran an AI enablement workshop and wrote role-specific onboarding guides for 6 marketing functions.</li>
+        <li>Designed and built the team's production agent system: orchestrator agents run specialised subagents in parallel, with MCP integrations for Canva, Linear and Miro. Content, data refreshes, reporting and knowledge upkeep run 24/7 unprompted.</li>
+        <li>Cut the Marketing Ops backlog by 50% and ticket completion time by ~60%, saving ~30 hours a week, by redesigning and documenting campaign intake, approvals and HubSpot workflows.</li>
+        <li>Built the marketing MBR/QBR reporting process from scratch: agents pull the data and synthesise it into the review deck. Run marketing data governance (attribution, lifecycle stages) with the Data and MarTech teams.</li>
+        <li>Built the evaluation frameworks for agent quality (skill-trigger accuracy, output quality, retrieval precision, regression tracking) and self-improvement loops that adopt a proposed rule change only if benchmark scores rise.</li>
+        <li>Set up memory and retrieval for the agents: a ~1,000-document wiki indexed with qmd (hybrid BM25 + vector search), plus context budgets and pruning.</li>
+        <li>Audited HubSpot data quality and traced ~20,000 duplicate contacts and deals to two concurrent ingest paths (Kafka producers and a reverse-ETL flow) with no dedup step; delivered the remediation plan.</li>
+        <li>Prototyped a context-management app (web app and MCP server) with a GitHub audit trail; handed it to engineering to build.</li>
       </ul>
+      </div>
+
+      <div class="role">
+      <div class="job-header">
+        <span class="role-title">Senior Performance Marketing Specialist</span>
+        <span class="job-date">Oct 2021 &ndash; Feb 2026</span>
+      </div>
+      <div class="job-sub">Joined as Performance Marketing Specialist; promoted to Senior in Jun 2024</div>
+      <ul>
+        <li>Owned the Segment CDP end to end, implemented CAPI events matched on hashed email, phone and click ID, and worked with marketing, product, data and legal to keep data pipelines clean and GDPR-compliant.</li>
+        <li>Built an incrementality testing framework in Python on the ad platform APIs, improving CAC by ~15%.</li>
+        <li>Implemented lifecycle-stage conversion events and automated internal reporting that closed gaps between in-platform and backend data: CVR up ~7%, a contribution to €2M+ ARR uplift, and ~10% more open pipeline.</li>
+      </ul>
+      </div>
     </div>
 
     <div class="job">
       <div class="job-header">
-        <span class="job-title">Marketing Enablement &amp; Efficacy Lead | Pleo</span>
-        <span class="job-date">Feb 2026 &ndash; Jun 2026</span>
+        <span class="job-title">Quandoo</span>
+        <span class="job-date">Jun 2019 &ndash; Sep 2021</span>
       </div>
-      <ul>
-        <li>Designed and built a production agent system for a 30+ person marketing team: multi-agent orchestration with specialised skills, tool use, MCP integrations (Canva, Linear, Miro) and 24/7 autonomous operation, where orchestrator agents coordinate specialised subagents in parallel. Content generation, data refresh, reporting and knowledge upkeep run without manual triggers.</li>
-        <li>Added self-improvement loops: weekly reflection agents propose rule changes, monthly evolution cycles approve a change only if benchmark scores rise, and decay-weighted memory scoring promotes high-value knowledge.</li>
-        <li>Wrote the evaluation frameworks for agent quality: skill-trigger accuracy benchmarks, output quality evals and retrieval precision metrics, with regression tracking in a structured benchmarks layer.</li>
-        <li>Set up memory and retrieval for the agents: a ~1,000-document vector-indexed wiki with semantic search, context-budget management and automated pruning, so agents stay within token limits and keep relevant context across sessions.</li>
-        <li>Starting with no AI infrastructure, reached 74% daily AI tool usage across the team (n=23 survey, March 2026); shipped 3 workflows into production use; ran an AI enablement workshop and wrote role-specific onboarding guides for 6 marketing functions.</li>
-      </ul>
-    </div>
-
-    <div class="job">
+      <div class="role">
       <div class="job-header">
-        <span class="job-title">Performance Marketing Specialist → Senior | Pleo</span>
-        <span class="job-date">Oct 2021 – Feb 2026</span>
+        <span class="role-title">Paid User Acquisition Manager</span>
+      </div>
       </div>
       <ul>
-        <li>Owned the Segment CDP end to end, implemented CAPI events with high-quality matching parameters, and worked with marketing, product, data and legal to keep data pipelines clean and GDPR-compliant. The current agent layer runs on this foundation.</li>
-        <li>Built an incrementality testing framework in Python on the ad platform APIs, improving CAC by ~15%; agent-driven creative testing now uses the same approach.</li>
-        <li>Implemented lifecycle-stage conversion events and automated internal reporting that closed gaps between in-platform and backend data: CVR up ~7%, a contribution to 2M€+ ARR uplift, and ~10% more open pipeline.</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-header">
-        <span class="job-title">Paid User Acquisition Manager | Quandoo</span>
-        <span class="job-date">Jun 2019 – Sept 2021</span>
-      </div>
-      <ul>
-        <li>Managed Google, Bing, and Meta campaigns with 6-digit monthly spend; built automated campaign structures via Search Ads 360; designed and analysed A/B tests in SQL.</li>
+        <li>Managed ~€150k a month across Google, Bing and Meta; built automated campaign structures via Search Ads 360; designed and analysed A/B tests in SQL.</li>
       </ul>
     </div>
   </div>
 
-  <!-- Sidebar -->
   <div class="sidebar">
 
     <div class="sidebar-section">
-      <div class="section-heading">Contact</div>
-      <a href="tel:+4917657914986">+49 176 57914986</a>
-      <a href="mailto:hello@nikdumroese.com">hello@nikdumroese.com</a>
-      <a href="https://linkedin.com/in/nikdumroese">linkedin.com/in/nikdumroese</a>
-    </div>
-
-    <div class="sidebar-section">
-      <div class="section-heading">Education</div>
-      <p style="font-weight:600;">Bachelor of Arts: Political Science</p>
-      <p>The University of Montana</p>
-      <p>Missoula, Montana, USA</p>
+      <div class="section-heading">Open-source projects</div>
+      <div class="job">
+      <ul>
+        <li><strong>agent-swarm</strong>: multi-agent swarm with no orchestrator; roles trade proposals and objections (Python).</li>
+        <li><strong>agent-governance</strong>: governance for marketing agents, with an action ledger and brand and spend checks (Next.js).</li>
+        <li><strong>audit-swarm</strong>: harness-agnostic multi-agent swarm that audits code, verifies research or stress-tests a plan (Python).</li>
+        <li><strong>crm-refine</strong>: streaming CRM dedupe and field standardisation with reviewable recipes; dependency-free (Python).</li>
+      </ul>
+      </div>
     </div>
 
     <div class="sidebar-section">
       <div class="section-heading">Skills</div>
 
       <div class="skill-group">
-        <span class="skill-label">Agentic Systems</span>
-        <span class="skill-list">Multi-agent orchestration, skill/tool/memory/eval decomposition, self-improving feedback loops, MCP, RAG architecture, vector search, context management, Claude / Claude Code</span>
+        <span class="skill-label">AI &amp; agents:</span>
+        <span class="skill-list">multi-agent orchestration, RAG, hybrid search (qmd), agent evals, context management</span>
       </div>
 
       <div class="skill-group">
-        <span class="skill-label">Evals &amp; Observability</span>
-        <span class="skill-list">Benchmark design, regression tracking, output quality scoring, retrieval precision metrics, structured logging</span>
+        <span class="skill-label">Martech &amp; RevOps:</span>
+        <span class="skill-list">CAPI, Google Tag Manager, Google Ads, Meta Ads, Search Ads 360, incrementality testing</span>
       </div>
 
       <div class="skill-group">
-        <span class="skill-label">Data &amp; Analytics</span>
-        <span class="skill-list">Python, SQL, BigQuery, ARIMAX / marketing mix modelling, Amplitude, Looker Studio, Fivetran, Streamlit</span>
-      </div>
-
-      <div class="skill-group">
-        <span class="skill-label">Marketing Infrastructure</span>
-        <span class="skill-list">Segment (CDP), CAPI, Google Tag Manager, HubSpot, incrementality testing, Google Ads, Meta Ads, Search Ads 360</span>
-      </div>
-
-      <div class="skill-group">
-        <span class="skill-label">Web</span>
-        <span class="skill-list">HTML, CSS, JavaScript</span>
+        <span class="skill-label">Data:</span>
+        <span class="skill-list">Looker Studio, Amplitude, Fivetran, Streamlit, marketing mix modelling (ARIMAX)</span>
       </div>
     </div>
 
     <div class="sidebar-section">
-      <div class="section-heading">Certifications</div>
-      <p class="cert-item">Google Tag Manager</p>
-      <p class="cert-item">Google Ads — Search &amp; Display</p>
-      <p class="cert-item">Google Analytics</p>
-      <p class="cert-item">Search Ads 360</p>
+      <div class="section-heading">Education</div>
+      <p><strong>BA, Political Science</strong>, The University of Montana, Missoula, USA</p>
     </div>
 
   </div>

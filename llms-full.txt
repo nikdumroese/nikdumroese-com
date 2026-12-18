@@ -135,53 +135,47 @@ DOCUMENT: CV — https://nikdumroese.com/Nik_Dumroese_CV.pdf
 ============================================================
 
 Niklaas Dumroese
-AI GTM Operations
-I run GTM operations and AI enablement for marketing teams. At Pleo that covers marketing ops governance, HubSpot ownership, the MBR/QBR reporting cadence and data quality, alongside a production agent system that handles content, reporting and knowledge upkeep for a 30+ person marketing team.
+AI Automation Lead
++49 176 57914986 · hello@nikdumroese.com · linkedin.com/in/nikdumroese · github.com/nikdumroese · nikdumroese.com
+I build and run AI systems for GTM teams. At Pleo I took a 30+ person marketing team from no AI infrastructure to a production agent system and 74% daily AI tool use, then moved to Revenue Operations, where we halved the Marketing Ops backlog.
+Core tools: Claude / Claude Code, MCP, RAG, agent evals, Python, SQL, BigQuery, HubSpot, Segment, Zapier
+Languages: English (native), German (B2)
 Experience
-AI & GTM Operations Enablement Manager | Pleo
-Jul 2026 – present
-Revenue Operations
-– Own Marketing Ops process governance: campaign intake, approval workflows and HubSpot workflow health, documented so the process no longer depends on what individual people remember.
-– Audited HubSpot data quality across the Pleo codebase and traced duplicate contacts and deals to two concurrent ingest paths (Kafka producers and a reverse-ETL flow) with no dedup step before ingest; delivered the remediation plan.
-– Built an internal context-management app (web app and MCP server) for the marketing org, with GitHub as the audit trail for every change and a Notion connection that proposes promotion candidates.
-– Run the marketing reporting cadence (MBR/QBR) and data governance, including attribution consistency and lifecycle stage alignment, with the Data and BAT teams.
-– Lead AI adoption across MOps workflows, including the governance, QA checklists and onboarding material that keep tools in use after the pilot.
-Marketing Enablement & Efficacy Lead | Pleo
-Feb 2026 – Jun 2026
-– Designed and built a production agent system for a 30+ person marketing team: multi-agent orchestration with specialised skills, tool use, MCP integrations (Canva, Linear, Miro) and 24/7 autonomous operation, where orchestrator agents coordinate specialised subagents in parallel. Content generation, data refresh, reporting and knowledge upkeep run without manual triggers.
-– Added self-improvement loops: weekly reflection agents propose rule changes, monthly evolution cycles approve a change only if benchmark scores rise, and decay-weighted memory scoring promotes high-value knowledge.
-– Wrote the evaluation frameworks for agent quality: skill-trigger accuracy benchmarks, output quality evals and retrieval precision metrics, with regression tracking in a structured benchmarks layer.
-– Set up memory and retrieval for the agents: a ~1,000-document vector-indexed wiki with semantic search, context-budget management and automated pruning, so agents stay within token limits and keep relevant context across sessions.
-– Starting with no AI infrastructure, reached 74% daily AI tool usage across the team (n=23 survey, March 2026); shipped 3 workflows into production use; ran an AI enablement workshop and wrote role-specific onboarding guides for 6 marketing functions.
-Performance Marketing Specialist → Senior | Pleo
+Pleo
+Oct 2021 – present
+Spend management SaaS · three roles in 5+ years
+AI Automation Lead, Marketing
+Feb 2026 – present
+Marketing team, then Revenue Operations from Jul 2026
+– Reached 74% daily AI tool use across the team (n=23 survey, March 2026); shipped 3 workflows into production use; ran an AI enablement workshop and wrote role-specific onboarding guides for 6 marketing functions.
+– Designed and built the team's production agent system: orchestrator agents run specialised subagents in parallel, with MCP integrations for Canva, Linear and Miro. Content, data refreshes, reporting and knowledge upkeep run 24/7 unprompted.
+– Cut the Marketing Ops backlog by 50% and ticket completion time by ~60%, saving ~30 hours a week, by redesigning and documenting campaign intake, approvals and HubSpot workflows.
+– Built the marketing MBR/QBR reporting process from scratch: agents pull the data and synthesise it into the review deck. Run marketing data governance (attribution, lifecycle stages) with the Data and MarTech teams.
+– Built the evaluation frameworks for agent quality (skill-trigger accuracy, output quality, retrieval precision, regression tracking) and self-improvement loops that adopt a proposed rule change only if benchmark scores rise.
+– Set up memory and retrieval for the agents: a ~1,000-document wiki indexed with qmd (hybrid BM25 + vector search), plus context budgets and pruning.
+– Audited HubSpot data quality and traced ~20,000 duplicate contacts and deals to two concurrent ingest paths (Kafka producers and a reverse-ETL flow) with no dedup step; delivered the remediation plan.
+– Prototyped a context-management app (web app and MCP server) with a GitHub audit trail; handed it to engineering to build.
+Senior Performance Marketing Specialist
 Oct 2021 – Feb 2026
-– Owned the Segment CDP end to end, implemented CAPI events with high-quality matching parameters, and worked with marketing, product, data and legal to keep data pipelines clean and GDPR-compliant. The current agent layer runs on this foundation.
-– Built an incrementality testing framework in Python on the ad platform APIs, improving CAC by ~15%; agent-driven creative testing now uses the same approach.
-– Implemented lifecycle-stage conversion events and automated internal reporting that closed gaps between in-platform and backend data: CVR up ~7%, a contribution to 2M€+ ARR uplift, and ~10% more open pipeline.
-Paid User Acquisition Manager | Quandoo
-Jun 2019 – Sept 2021
-– Managed Google, Bing, and Meta campaigns with 6-digit monthly spend; built automated campaign structures via Search Ads 360; designed and analysed A/B tests in SQL.
-Contact
-+49 176 57914986
-hello@nikdumroese.com
-linkedin.com/in/nikdumroese
-Education
-Bachelor of Arts: Political Science
-The University of Montana
-Missoula, Montana, USA
+Joined as Performance Marketing Specialist; promoted to Senior in Jun 2024
+– Owned the Segment CDP end to end, implemented CAPI events matched on hashed email, phone and click ID, and worked with marketing, product, data and legal to keep data pipelines clean and GDPR-compliant.
+– Built an incrementality testing framework in Python on the ad platform APIs, improving CAC by ~15%.
+– Implemented lifecycle-stage conversion events and automated internal reporting that closed gaps between in-platform and backend data: CVR up ~7%, a contribution to €2M+ ARR uplift, and ~10% more open pipeline.
+Quandoo
+Jun 2019 – Sep 2021
+Paid User Acquisition Manager
+– Managed ~€150k a month across Google, Bing and Meta; built automated campaign structures via Search Ads 360; designed and analysed A/B tests in SQL.
+Open-source projects
+– agent-swarm: multi-agent swarm with no orchestrator; roles trade proposals and objections (Python).
+– agent-governance: governance for marketing agents, with an action ledger and brand and spend checks (Next.js).
+– audit-swarm: harness-agnostic multi-agent swarm that audits code, verifies research or stress-tests a plan (Python).
+– crm-refine: streaming CRM dedupe and field standardisation with reviewable recipes; dependency-free (Python).
 Skills
-Agentic Systems
-Multi-agent orchestration, skill/tool/memory/eval decomposition, self-improving feedback loops, MCP, RAG architecture, vector search, context management, Claude / Claude Code
-Evals & Observability
-Benchmark design, regression tracking, output quality scoring, retrieval precision metrics, structured logging
-Data & Analytics
-Python, SQL, BigQuery, ARIMAX / marketing mix modelling, Amplitude, Looker Studio, Fivetran, Streamlit
-Marketing Infrastructure
-Segment (CDP), CAPI, Google Tag Manager, HubSpot, incrementality testing, Google Ads, Meta Ads, Search Ads 360
-Web
-HTML, CSS, JavaScript
-Certifications
-Google Tag Manager
-Google Ads — Search & Display
-Google Analytics
-Search Ads 360
+AI & agents:
+multi-agent orchestration, RAG, hybrid search (qmd), agent evals, context management
+Martech & RevOps:
+CAPI, Google Tag Manager, Google Ads, Meta Ads, Search Ads 360, incrementality testing
+Data:
+Looker Studio, Amplitude, Fivetran, Streamlit, marketing mix modelling (ARIMAX)
+Education
+BA, Political Science, The University of Montana, Missoula, USA

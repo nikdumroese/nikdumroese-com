@@ -9,7 +9,7 @@ I build the measurement models, data pipelines and agents that marketing teams r
 - [Home](https://nikdumroese.com/): positioning, selected work (5 case studies), the live Lab, and open-source projects.
 - [Lab](https://nikdumroese.com/lab/): four live agent and CRM-data tools that run in the browser.
 - [About](https://nikdumroese.com/about.html): background — from performance marketing to performance of GTM — and how I work.
-- [CV (PDF)](https://nikdumroese.com/Nik_Dumroese_CV.pdf): full experience, skills, and certifications.
+- [CV (PDF)](https://nikdumroese.com/Nik_Dumroese_CV.pdf): full experience, open-source projects, and skills.
 
 ## Selected work
 
