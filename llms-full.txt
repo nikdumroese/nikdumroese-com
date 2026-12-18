@@ -135,8 +135,8 @@ DOCUMENT: CV — https://nikdumroese.com/Nik_Dumroese_CV.pdf
 ============================================================
 
 Niklaas Dumroese
-AI Automation Lead
 +49 176 57914986 · hello@nikdumroese.com · linkedin.com/in/nikdumroese · github.com/nikdumroese · nikdumroese.com
+AI Automation Lead
 I build and run AI systems for GTM teams. At Pleo I took a 30+ person marketing team from no AI infrastructure to a production agent system and 74% daily AI tool use, then moved to Revenue Operations, where we halved the Marketing Ops backlog.
 Core tools: Claude / Claude Code, MCP, RAG, agent evals, Python, SQL, BigQuery, HubSpot, Segment, Zapier
 Languages: English (native), German (B2)
