@@ -142,15 +142,15 @@ Core tools: Claude / Claude Code, MCP, RAG, agent evals, Python, SQL, BigQuery, 
 Languages: English (native), German (B2)
 Experience
 Pleo
-Oct 2021 – present
-Spend management SaaS · three roles in 5+ years
+Oct 2021 – Oct 2026
+Spend management SaaS · three roles in 5 years
 AI Automation Lead, Marketing
-Feb 2026 – present
+Feb 2026 – Oct 2026
 Marketing team, then Revenue Operations from Jul 2026
 – Reached 74% daily AI tool use across the team (n=23 survey, March 2026); shipped 3 workflows into production use; ran an AI enablement workshop and wrote role-specific onboarding guides for 6 marketing functions.
 – Designed and built the team's production agent system: orchestrator agents run specialised subagents in parallel, with MCP integrations for Canva, Linear and Miro. Content, data refreshes, reporting and knowledge upkeep run 24/7 unprompted.
 – Cut the Marketing Ops backlog by 50% and ticket completion time by ~60%, saving ~30 hours a week, by redesigning and documenting campaign intake, approvals and HubSpot workflows.
-– Built the marketing MBR/QBR reporting process from scratch: agents pull the data and synthesise it into the review deck. Run marketing data governance (attribution, lifecycle stages) with the Data and MarTech teams.
+– Built the marketing MBR/QBR reporting process from scratch: agents pull the data and synthesise it into the review deck. Ran marketing data governance (attribution, lifecycle stages) with the Data and MarTech teams.
 – Built the evaluation frameworks for agent quality (skill-trigger accuracy, output quality, retrieval precision, regression tracking) and self-improvement loops that adopt a proposed rule change only if benchmark scores rise.
 – Set up memory and retrieval for the agents: a ~1,000-document wiki indexed with qmd (hybrid BM25 + vector search), plus context budgets and pruning.
 – Audited HubSpot data quality and traced ~20,000 duplicate contacts and deals to two concurrent ingest paths (Kafka producers and a reverse-ETL flow) with no dedup step; delivered the remediation plan.
