@@ -151,16 +151,16 @@ Marketing team, then Revenue Operations from Jul 2026
 – Designed and built the team's production agent system: orchestrator agents ran specialised subagents in parallel, with MCP integrations for Canva, Linear and Miro. Content, data refreshes, reporting and knowledge upkeep ran on schedules.
 – Cut the Marketing Ops backlog by 50% and ticket completion time by ~60%, saving ~30 hours a week, by redesigning and documenting campaign intake, approvals and HubSpot workflows.
 – Built the marketing MBR/QBR reporting process from scratch: agents pulled the data and synthesised it into the review deck. Ran marketing data governance (attribution, lifecycle stages) with the Data and MarTech teams.
-– Built the evaluation frameworks for agent quality (skill-trigger accuracy, output quality, retrieval precision, regression tracking) and self-improvement loops that adopted a proposed rule change only if benchmark scores rise.
-– Set up memory and retrieval for the agents: a ~1,000-document wiki indexed with qmd (hybrid BM25 + vector search), plus context budgets and pruning.
+– Built the evaluation frameworks for agent quality (skill-trigger accuracy, output quality, retrieval precision, regression tracking) and self-improvement loops that adopted a proposed rule change only if benchmark scores rose.
+– Set up memory and retrieval for the agents: a ~1,000-document wiki indexed with qmd (hybrid BM25 + vector search).
 – Audited HubSpot data quality and traced ~20,000 duplicate contacts and deals to two concurrent ingest paths (Kafka producers and a reverse-ETL flow) with no dedup step; delivered the remediation plan.
-– Prototyped a context-management app (web app and MCP server) with a GitHub audit trail; handed it to engineering to build.
 Senior Performance Marketing Specialist
 Oct 2021 – Feb 2026
 Joined as Performance Marketing Specialist; promoted to Senior in Jun 2024
-– Owned the Segment CDP end to end, implemented CAPI events matched on hashed email, phone and click ID, and worked with marketing, product, data and legal to keep data pipelines clean and GDPR-compliant.
+– Owned the Segment CDP end to end and implemented CAPI events matched on hashed email, phone and click ID; worked closely with the website team on conversion events, attribution, consent and CRO tests, and with legal on GDPR compliance.
 – Built an incrementality testing framework in Python on the ad platform APIs, improving CAC by ~15%.
 – Implemented lifecycle-stage conversion events and automated internal reporting that closed gaps between in-platform and backend data: CVR up ~7%, a contribution to €2M+ ARR uplift, and ~10% more open pipeline.
+– Worked with SDRs and Sales on lead handoff, and with Marketing Ops on refining HubSpot MQL and intent-scoring definitions.
 Quandoo
 Jun 2019 – Sep 2021
 Paid User Acquisition Manager
